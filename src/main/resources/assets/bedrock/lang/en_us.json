@@ -1,0 +1,10 @@
+{
+  "item.bedrock.wooden_pickaxe": "Wooden Pickaxe",
+
+  "tooltip.bedrock.wooden_pickaxe": "A crude tool, useful for breaking down walls.",
+
+  "stacker.bedrock.mining_damage": "mining damage",
+  "stacker.bedrock.physical_damage": "physical damage (melee)",
+  "stacker.bedrock.attack_cooldown": "attacks per second",
+  "tooltip.bedrock.item_level": "Item Level"
+}

@@ -1,0 +1,33 @@
+{
+	"schemaVersion": 1,
+	"id": "bedrock",
+	"version": "${version}",
+	"name": "Bedrock",
+	"description": "",
+	"authors": [
+		"Nitron"
+	],
+	"license": "ARR",
+	"icon": "assets/bedrock/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"dev.rr.bedrock.Bedrock"
+		],
+		"client": [
+			"dev.rr.bedrock.client.BedrockClient"
+		],
+		"fabric-datagen": [
+			"dev.rr.bedrock.BedrockDataGenerator"
+		]
+	},
+	"accessWidener": "bedrock.accesswidener",
+	"mixins": [
+		"bedrock.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~1.21.1",
+		"java": ">=21"
+	}
+}
